@@ -10,7 +10,7 @@ import (
 	"text/template"
 
 	"github.com/gosimple/slug"
-	"github.com/wcharczuk/go-chart/v2"
+	chart "github.com/go-analyze/charts/chartdraw"
 	"gopkg.in/yaml.v3"
 )
 
